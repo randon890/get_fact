@@ -29,7 +29,7 @@ pip install requests pyttsx3
 ## Запуск
 
 ```bash
-python main.py
+python fact.py
 ```
 
 Скрипт запросит факт дня, напечатает его в консоль и произнесёт вслух.
